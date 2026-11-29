@@ -1,0 +1,232 @@
+{
+  "format": "MILLAW01",
+  "version": 1,
+  "header_bytes": 56,
+  "byte_order": "little",
+  "layout": "row-major",
+  "file": "mini_llama_weights.bin",
+  "file_bytes": 23256,
+  "sha256": "ccc226cfdfff9763bf7c0c23cde692a9876c23eeae89ee290304c52790d0a416",
+  "checkpoint_sha256": "a29bac44b6225b2cb27ebb991a410680dacbc8851b3aaae2beb19e2d55e7fbb6",
+  "config": {
+    "vocab_size": 256,
+    "block_size": 4,
+    "d_model": 8,
+    "n_heads": 2,
+    "d_ff": 24,
+    "n_layers": 2,
+    "dropout": 0.0,
+    "n_kv_heads": 2
+  },
+  "rms_eps": 1e-05,
+  "rope_base": 10000.0,
+  "rope_pairing": "adjacent",
+  "tied_weights": false,
+  "tensors": [
+    {
+      "name": "token_embedding.weight",
+      "shape": [
+        256,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 56,
+      "nbytes": 8192
+    },
+    {
+      "name": "blocks.0.attention_norm.gamma",
+      "shape": [
+        8
+      ],
+      "dtype": "float32",
+      "offset": 8248,
+      "nbytes": 32
+    },
+    {
+      "name": "blocks.0.attention.q_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 8280,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.0.attention.k_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 8536,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.0.attention.v_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 8792,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.0.attention.out_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 9048,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.0.ffn_norm.gamma",
+      "shape": [
+        8
+      ],
+      "dtype": "float32",
+      "offset": 9304,
+      "nbytes": 32
+    },
+    {
+      "name": "blocks.0.ffn.gate_proj.weight",
+      "shape": [
+        24,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 9336,
+      "nbytes": 768
+    },
+    {
+      "name": "blocks.0.ffn.up_proj.weight",
+      "shape": [
+        24,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 10104,
+      "nbytes": 768
+    },
+    {
+      "name": "blocks.0.ffn.down_proj.weight",
+      "shape": [
+        8,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 10872,
+      "nbytes": 768
+    },
+    {
+      "name": "blocks.1.attention_norm.gamma",
+      "shape": [
+        8
+      ],
+      "dtype": "float32",
+      "offset": 11640,
+      "nbytes": 32
+    },
+    {
+      "name": "blocks.1.attention.q_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 11672,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.1.attention.k_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 11928,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.1.attention.v_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 12184,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.1.attention.out_proj.weight",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 12440,
+      "nbytes": 256
+    },
+    {
+      "name": "blocks.1.ffn_norm.gamma",
+      "shape": [
+        8
+      ],
+      "dtype": "float32",
+      "offset": 12696,
+      "nbytes": 32
+    },
+    {
+      "name": "blocks.1.ffn.gate_proj.weight",
+      "shape": [
+        24,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 12728,
+      "nbytes": 768
+    },
+    {
+      "name": "blocks.1.ffn.up_proj.weight",
+      "shape": [
+        24,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 13496,
+      "nbytes": 768
+    },
+    {
+      "name": "blocks.1.ffn.down_proj.weight",
+      "shape": [
+        8,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 14264,
+      "nbytes": 768
+    },
+    {
+      "name": "final_norm.gamma",
+      "shape": [
+        8
+      ],
+      "dtype": "float32",
+      "offset": 15032,
+      "nbytes": 32
+    },
+    {
+      "name": "lm_head.weight",
+      "shape": [
+        256,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 15064,
+      "nbytes": 8192
+    }
+  ]
+}

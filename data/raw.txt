@@ -1,0 +1,6 @@
+red light means stop.
+green light means go.
+yellow light means slow.
+red sign means stop.
+green sign means go.
+yellow sign means slow.

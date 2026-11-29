@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.exe
+*.obj
+*.o
+*.zip
+Thumbs.db
+.DS_Store

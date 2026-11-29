@@ -1,0 +1,437 @@
+{
+  "format": "MILLREF1",
+  "version": 1,
+  "header_bytes": 20,
+  "file": "golden_reference.bin",
+  "byte_order": "little",
+  "layout": "row-major",
+  "file_bytes": 10536,
+  "sha256": "ce26102622d4bd37e985629d33de15f706b75f26739276f345b6fcee6d31ac86",
+  "checkpoint_sha256": "a29bac44b6225b2cb27ebb991a410680dacbc8851b3aaae2beb19e2d55e7fbb6",
+  "prompt": "rede",
+  "token_ids": [
+    114,
+    101,
+    100,
+    101
+  ],
+  "greedy_next": 97,
+  "tensors": [
+    {
+      "name": "token_ids",
+      "shape": [
+        1,
+        4
+      ],
+      "dtype": "int32",
+      "offset": 20,
+      "nbytes": 16
+    },
+    {
+      "name": "token_embedding",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 36,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.attention_norm",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 164,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.q",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 292,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.k",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 420,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.v",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 548,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.q_rope",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 676,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.k_rope",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 804,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.attention_weights",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 932,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.attention_output",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 1060,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.after_attention",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 1188,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.ffn_norm",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 1316,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.gate",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 1444,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.0.up",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 1828,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.0.silu_gate",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 2212,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.0.gated_features",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 2596,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.0.ffn_output",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 2980,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.0.output",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 3108,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.attention_norm",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 3236,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.q",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 3364,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.k",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 3492,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.v",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 3620,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.q_rope",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 3748,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.k_rope",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 3876,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.attention_weights",
+      "shape": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "dtype": "float32",
+      "offset": 4004,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.attention_output",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 4132,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.after_attention",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 4260,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.ffn_norm",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 4388,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.gate",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 4516,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.1.up",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 4900,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.1.silu_gate",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 5284,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.1.gated_features",
+      "shape": [
+        1,
+        4,
+        24
+      ],
+      "dtype": "float32",
+      "offset": 5668,
+      "nbytes": 384
+    },
+    {
+      "name": "blocks.1.ffn_output",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 6052,
+      "nbytes": 128
+    },
+    {
+      "name": "blocks.1.output",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 6180,
+      "nbytes": 128
+    },
+    {
+      "name": "final_norm",
+      "shape": [
+        1,
+        4,
+        8
+      ],
+      "dtype": "float32",
+      "offset": 6308,
+      "nbytes": 128
+    },
+    {
+      "name": "logits",
+      "shape": [
+        1,
+        4,
+        256
+      ],
+      "dtype": "float32",
+      "offset": 6436,
+      "nbytes": 4096
+    },
+    {
+      "name": "greedy_next",
+      "shape": [
+        1
+      ],
+      "dtype": "int32",
+      "offset": 10532,
+      "nbytes": 4
+    }
+  ]
+}
