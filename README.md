@@ -12,6 +12,7 @@
 | `train_mini_llama.py`、`inference.py`、`kv_cache.py` | 训练、采样和动态及预分配缓存 |
 | `benchmark.py`、`plot_benchmark.py`、`benchmarks/stage11_1_final_cpu/` | 性能基准、作图和实测数据 |
 | `export_weights.py`、`export_reference.py`、`verify_reference.c` | 导出权重与中间张量，并用 C 对齐 PyTorch |
+| `inference.c`、`mini_llama.c` | 独立的 C 贪心推理命令和共享前向实现 |
 | `research_stage11.py`、`exports/stage11/` | GQA/MQA、低精度缓存、缓存恢复和 SLO 调度实验 |
 | `test/`、`docs/` | 测试、阶段 1–11 总结和 KV Cache 说明 |
 
@@ -34,6 +35,18 @@ python plot_benchmark.py benchmarks/cpu_repeat
 ```powershell
 python train_mini_llama.py --checkpoint checkpoints/mini-llama-retrained.pt
 ```
+
+### C 贪心推理
+
+在仓库根目录用 GCC 编译，直接读取仓库中的二进制权重。运行 CLI 只需要编译后的程序和权重文件。
+
+```sh
+gcc -std=c11 -O2 -Wall -Wextra -Werror -ffp-contract=off inference.c mini_llama.c -o inference.exe -lm
+./inference.exe exports/stage11/mini_llama_weights.bin "rede" 12
+python -m test.test_c_inference
+```
+
+输入为非空 UTF-8 prompt，token 数为非负整数。标准输出为一行空格分隔的新 token ID。每一步按字节保留最后一个上下文窗口，并以贪心方式选取下一个 token，与 Python 的无缓存生成一致。对照测试需要 PyTorch 和 GCC。
 
 ## 实验结果
 

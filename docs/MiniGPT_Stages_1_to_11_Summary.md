@@ -97,7 +97,7 @@ Prefill 一次处理整个 prompt，逐层保存 RoPE 后的 K 和投影后的 V
 py -B .\plot_benchmark.py .\benchmarks\stage11_1_final_cpu
 .\.venv\Scripts\python.exe -B .\export_weights.py
 .\.venv\Scripts\python.exe -B .\export_reference.py
-gcc -std=c11 -O2 -Wall -Wextra -Werror -ffp-contract=off .\verify_reference.c -o .\exports\stage11\verify_reference.exe -lm
+gcc -std=c11 -O2 -Wall -Wextra -Werror -ffp-contract=off .\verify_reference.c .\mini_llama.c -o .\exports\stage11\verify_reference.exe -lm
 .\exports\stage11\verify_reference.exe .\exports\stage11\mini_llama_weights.bin .\exports\stage11\golden_reference.bin
 .\.venv\Scripts\python.exe -B .\research_stage11.py
 ```
